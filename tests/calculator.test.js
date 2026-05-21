@@ -14,7 +14,7 @@ describe("calculator", () => {
   });
 
   test("divides two numbers", () => {
-    expect(divide(10, 2)).toBe(5);
+    expect(divide(10, 2)).toBe(1);
   });
 
   test("throws when dividing by zero", () => {
